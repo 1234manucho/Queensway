@@ -194,3 +194,4 @@ The following original school photographs were supplied by the user and are incl
 The supplied photographs and branding are not relicensed by this project. All six photographs appear in the gallery; the lightbox preserves each complete image. Gallery thumbnails use their full proportions. Display crops elsewhere are controlled by CSS. The older `classroom.jpg`, `discover.jpg`, `create.jpg` and `together.jpg` URLs are retained as identical copies of the corresponding school photographs for compatibility; no stock photographs remain.
 
 DM Sans and Lora are distributed under the SIL Open Font License. Their licence notices are included in `licenses/`. The source banner was supplied by the user and is not relicensed by this project.
+# Performance optimization 1796200138
