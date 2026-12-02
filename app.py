@@ -1,3 +1,4 @@
+import metrics
 """Queensway Early Years — Flask application factory and routes."""
 import os
 import secrets
